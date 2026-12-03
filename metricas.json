@@ -1,0 +1,208 @@
+{
+  "grupo": 1,
+  "semilla": 1,
+  "n_muestra": 36168,
+  "n_train": 25317,
+  "n_test": 10851,
+  "tasa_positivos_test": 0.11694774675145148,
+  "criterio": {
+    "recall_min": 0.6,
+    "precision_min": 0.25
+  },
+  "modelos": {
+    "base": {
+      "nombre": "Árbol de decisión (prof. 3)",
+      "metricas": {
+        "umbral": 0.43,
+        "accuracy": 0.7028845267717261,
+        "precision_0": 0.9371562156215621,
+        "recall_0": 0.7112293884366521,
+        "f1_0": 0.8087100984929394,
+        "precision_1": 0.22687901648505168,
+        "recall_1": 0.6398739164696612,
+        "f1_1": 0.334983498349835,
+        "roc_auc": 0.7185600825293156,
+        "pr_auc": 0.2831626690256604,
+        "cm": [
+          [
+            6815,
+            2767
+          ],
+          [
+            457,
+            812
+          ]
+        ],
+        "top10": {
+          "frac": 0.1,
+          "captura": 0.29550827423167847,
+          "precision": 0.3453038674033149,
+          "lift": 2.95263377871818
+        },
+        "top20": {
+          "frac": 0.2,
+          "captura": 0.4389282899921198,
+          "precision": 0.25656379548595115,
+          "lift": 2.1938327382332985
+        }
+      }
+    },
+    "alt": {
+      "nombre": "HistGradientBoosting",
+      "metricas": {
+        "umbral": 0.51,
+        "accuracy": 0.8301539028660953,
+        "precision_0": 0.9434957020057306,
+        "recall_0": 0.8591108328115216,
+        "f1_0": 0.8993281258534986,
+        "precision_1": 0.36500470366886173,
+        "recall_1": 0.61150512214342,
+        "f1_1": 0.45714285714285713,
+        "roc_auc": 0.7935461140939498,
+        "pr_auc": 0.4314201290350252,
+        "cm": [
+          [
+            8232,
+            1350
+          ],
+          [
+            493,
+            776
+          ]
+        ],
+        "top10": {
+          "frac": 0.1,
+          "captura": 0.4310480693459417,
+          "precision": 0.503683241252302,
+          "lift": 4.306908471890251
+        },
+        "top20": {
+          "frac": 0.2,
+          "captura": 0.6146572104018913,
+          "precision": 0.3592814371257485,
+          "lift": 3.0721535652100056
+        }
+      }
+    }
+  },
+  "elegido": "alt",
+  "hiperparametros": {
+    "min_samples_leaf": 20,
+    "max_leaf_nodes": 15,
+    "max_iter": 100,
+    "learning_rate": 0.1,
+    "l2_regularization": 10.0
+  },
+  "importancias": [
+    {
+      "variable": "contact",
+      "importancia": 0.0681312593763688
+    },
+    {
+      "variable": "month",
+      "importancia": 0.06772420510679751
+    },
+    {
+      "variable": "poutcome",
+      "importancia": 0.02723522516196719
+    },
+    {
+      "variable": "day",
+      "importancia": 0.02596605073967324
+    },
+    {
+      "variable": "housing",
+      "importancia": 0.01325965137877545
+    },
+    {
+      "variable": "balance",
+      "importancia": 0.011363028162701317
+    },
+    {
+      "variable": "age",
+      "importancia": 0.009417949237957557
+    },
+    {
+      "variable": "loan",
+      "importancia": 0.004651994751783017
+    },
+    {
+      "variable": "pdays",
+      "importancia": 0.004054884231811729
+    },
+    {
+      "variable": "education",
+      "importancia": 0.001567803698127901
+    },
+    {
+      "variable": "marital",
+      "importancia": 0.001287990895721669
+    },
+    {
+      "variable": "previous",
+      "importancia": 0.000655846207567734
+    },
+    {
+      "variable": "default",
+      "importancia": -3.507528809845173e-05
+    },
+    {
+      "variable": "job",
+      "importancia": -0.000622974946951138
+    }
+  ],
+  "pca": {
+    "componentes_80": 10,
+    "columnas": 54
+  },
+  "variables_modelo": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "day",
+    "month",
+    "pdays",
+    "previous",
+    "poutcome"
+  ],
+  "variables_nuevas": [
+    "CONTACTADO_ANTES",
+    "LOG_SALDO",
+    "NUM_PRESTAMOS",
+    "MES_NUM",
+    "SALDO_NEGATIVO"
+  ],
+  "variables_excluidas": [
+    "duration",
+    "campaign"
+  ],
+  "rangos_train": {
+    "age": [
+      18.0,
+      95.0
+    ],
+    "balance": [
+      -3313.0,
+      102127.0
+    ],
+    "day": [
+      1.0,
+      31.0
+    ],
+    "pdays": [
+      -1.0,
+      871.0
+    ],
+    "previous": [
+      0.0,
+      275.0
+    ]
+  },
+  "cita": "Moro, S., Rita, P., & Cortez, P. (2014). Bank Marketing [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306"
+}
