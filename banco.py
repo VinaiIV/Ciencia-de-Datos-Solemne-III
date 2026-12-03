@@ -26,7 +26,7 @@ from sklearn.tree import DecisionTreeClassifier
 # --------------------------------------------------------------------------- #
 # Configuración del grupo  (EDITAR)
 # --------------------------------------------------------------------------- #
-GRUPO = 1          # <-- número de su grupo: es la semilla aleatoria de TODO el proyecto
+GRUPO = 2     
 SEED = GRUPO
 
 RAIZ = Path(__file__).resolve().parent
